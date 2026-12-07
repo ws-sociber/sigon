@@ -3,13 +3,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="refresh" content="0; url=https://script.google.com/a/macros/sociber.cl/s/AKfycbwAWpH6B6bkr1fAV2t_2yGyEQP3aCY7cBG1mEMvGJhJ2l0N1Rzlk5gceInMHo6WEODJ/exec" />
   <title>Redirigiendo...</title>
-  <script>
-    window.location.replace("https://script.google.com/a/macros/sociber.cl/s/AKfycbwAWpH6B6bkr1fAV2t_2yGyEQP3aCY7cBG1mEMvGJhJ2l0N1Rzlk5gceInMHo6WEODJ/exec");
-  </script>
 </head>
 <body>
-  <p>Redirigiendo a la aplicación... Si no ocurre automáticamente, <a href="https://script.google.com/a/macros/sociber.cl/s/AKfycbwAWpH6B6bkr1fAV2t_2yGyEQP3aCY7cBG1mEMvGJhJ2l0N1Rzlk5gceInMHo6WEODJ/exec">haz clic aquí</a>.</p>
+  <p>Redirigiendo a la aplicación... Si no ocurre automáticamente, <a id="fallback-link" href="#">haz clic aquí</a>.</p>
+  <script>
+    const TARGET_URL = "https://script.google.com/a/macros/sociber.cl/s/AKfycbwAWpH6B6bkr1fAV2t_2yGyEQP3aCY7cBG1mEMvGJhJ2l0N1Rzlk5gceInMHo6WEODJ/exec";
+    const linkEl = document.getElementById("fallback-link");
+    linkEl.href = TARGET_URL;
+    window.location.replace(TARGET_URL);
+  </script>
 </body>
 </html>
